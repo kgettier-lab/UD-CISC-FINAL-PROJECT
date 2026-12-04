@@ -5,7 +5,7 @@ stats with bar graphs, a calendar of workout days, a history of past weeks,
 and exercise guides for each type of workout.
 
 - **Live site:** https://kgettier-lab.github.io/UD-CISC-FINAL-PROJECT/
-- **Video walkthrough:** PASTE VIDEO LINK HERE
+- **Video walkthrough:** https://drive.google.com/file/d/1A35GpRSUg700_K47Nt45w3xk0KvaZsCu/view?usp=sharing  
 
 ## Files
 
