@@ -14,7 +14,6 @@ and exercise guides for each type of workout.
 | `main.py` | The website code and its unit tests |
 | `CS1 Final Project 1_ Design.docx` | Planning / design document |
 | `CS1 Final Project 3_ Feedback.docx` | User testing document |
-| `llm_conversation.md` | The full conversation with the AI used on this project |
 | `gym.png`, `log.png`, `add.png` | Page backgrounds (Home, Workout Log, Add Workout) |
 | `run.svg`, `lift.svg`, `bike.svg`, `swim.svg`, `yoga.svg`, `other.svg` | Exercise guide pictures |
 
