@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="200" viewBox="0 0 200 200">
+  <rect width="200" height="200" rx="24" fill="#1d70b8"/>
+  <text x="100" y="115" font-size="90" text-anchor="middle">&#x1F3CA;</text>
+  <text x="100" y="175" font-size="28" font-family="Arial, sans-serif" font-weight="bold" fill="white" text-anchor="middle">Swim</text>
+</svg>
